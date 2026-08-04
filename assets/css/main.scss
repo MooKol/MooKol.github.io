@@ -40,12 +40,14 @@
 
 /* Publication spacing */
 .archive .archive__item-title {
+  font-size: 1.15rem; /* publication title */
   margin-top: 0.4rem;
   margin-bottom: 0.20rem;
   line-height: 1.15;
 }
 
 .archive .archive__item > p {
+  font-size: 0.9rem; /* venue, summary, and download links */
   margin-top: 0;
   margin-bottom: 0.3rem;
   line-height: 1.3;
