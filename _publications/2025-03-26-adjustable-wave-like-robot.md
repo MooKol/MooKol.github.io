@@ -9,7 +9,6 @@ venue: 'Mechanics Based Design of Structures and Machines'
 paperurl: 'https://doi.org/10.1080/15397734.2025.2483868'
 bibtexurl: '/files/bib/kolani2025adjustable.bib'
 doi: '10.1080/15397734.2025.2483868'
-citation: 'Kolani, M. R., Mirhaghgoo Jalali, A., Zareinejad, M., &amp; Ghafarirad, H. (2025). &quot;Adjustable Wave-like Robot (AWR): design, analysis, and experiment.&quot; <i>Mechanics Based Design of Structures and Machines</i>, 53(11), 7848–7864.'
 ---
 
 This paper introduces the Adjustable Wave-like Robot, a two-actuator flexible robot that changes its height, amplitude, and wavelength to move through confined and uneven environments.
