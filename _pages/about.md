@@ -11,9 +11,11 @@ I am a researcher at the [Chair of Computing in Civil and Building Engineering](
 
 ## Publications
 
+<div class="profile-publications">
 {% assign profile_publications = site.publications | sort: "date" | reverse %}
 {% for post in profile_publications %}
   {% include archive-single.html %}
 {% endfor %}
+</div>
 
 [View all publications]({{ base_path }}/publications/){: .btn .btn--primary}
