@@ -1,0 +1,225 @@
+/* ========================================================================== 
+   EXPERIENCES
+   ========================================================================== */
+
+.experiences {
+  --experience-accent: var(--global-base-color);
+  --experience-surface: var(--global-bg-color);
+  --experience-soft: var(--global-footer-bg-color);
+  max-width: 56rem;
+}
+
+.experiences__intro {
+  max-width: 45rem;
+  margin: 0 0 1.5rem;
+  color: var(--global-text-color-light);
+  font-size: 1.05rem;
+  line-height: 1.7;
+}
+
+.experiences__nav {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 0.65rem;
+  margin-bottom: 3rem;
+
+  a {
+    display: flex;
+    flex-direction: column;
+    gap: 0.1rem;
+    padding: 0.75rem 0.9rem;
+    color: var(--global-text-color);
+    text-decoration: none;
+    border: 1px solid var(--global-border-color);
+    border-radius: 0.6rem;
+    background: var(--experience-surface);
+    transition: transform 0.2s ease, border-color 0.2s ease;
+
+    &:hover,
+    &:focus-visible {
+      color: var(--global-text-color);
+      text-decoration: none;
+      border-color: var(--experience-accent);
+      transform: translateY(-2px);
+    }
+  }
+
+  span {
+    font-weight: 700;
+  }
+
+  small {
+    color: var(--global-text-color-light);
+    font-size: 0.72rem;
+  }
+}
+
+.experiences__timeline {
+  position: relative;
+  padding-left: 2.35rem;
+
+  &::before {
+    position: absolute;
+    top: 0.6rem;
+    bottom: 1.25rem;
+    left: 0.48rem;
+    width: 2px;
+    background: var(--global-border-color);
+    content: "";
+  }
+}
+
+.experience-stage {
+  position: relative;
+  padding-bottom: 4rem;
+  scroll-margin-top: 6rem;
+
+  &:last-child {
+    padding-bottom: 1rem;
+  }
+}
+
+.experience-stage__header {
+  margin-bottom: 1.25rem;
+
+  h2 {
+    margin: 0.1rem 0 0.15rem;
+    padding: 0;
+    font-size: 1.65rem;
+    line-height: 1.15;
+    border: 0;
+  }
+}
+
+.experience-stage__marker {
+  position: absolute;
+  top: 0.36rem;
+  left: -2.34rem;
+  width: 1rem;
+  height: 1rem;
+  border: 3px solid var(--global-bg-color);
+  border-radius: 50%;
+  background: var(--experience-accent);
+  box-shadow: 0 0 0 2px var(--experience-accent);
+}
+
+.experience-stage__period {
+  margin: 0;
+  color: var(--experience-accent);
+  font-size: 0.75rem;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  line-height: 1.2;
+  text-transform: uppercase;
+}
+
+.experience-stage__field {
+  margin: 0;
+  color: var(--global-text-color-light);
+  font-size: 0.95rem;
+}
+
+.experience-projects {
+  display: grid;
+  gap: 1.35rem;
+}
+
+.experience-project {
+  overflow: hidden;
+  border: 1px solid var(--global-border-color);
+  border-radius: 0.75rem;
+  background: var(--experience-surface);
+  box-shadow: 0 0.2rem 0.75rem rgba(0, 0, 0, 0.06);
+}
+
+.experience-project__content {
+  padding: 1.1rem 1.2rem 1rem;
+
+  h3 {
+    margin: 0.15rem 0 0.75rem;
+    font-size: 1.15rem;
+    line-height: 1.3;
+  }
+}
+
+.experience-project__year {
+  margin: 0;
+  color: var(--experience-accent);
+  font-size: 0.72rem;
+  font-weight: 700;
+  letter-spacing: 0.07em;
+  line-height: 1.2;
+  text-transform: uppercase;
+}
+
+.experience-project__keywords {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.4rem;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+
+  li {
+    padding: 0.28rem 0.55rem;
+    color: var(--global-text-color);
+    font-size: 0.7rem;
+    line-height: 1.2;
+    border: 1px solid var(--global-border-color);
+    border-radius: 999px;
+    background: var(--experience-soft);
+  }
+}
+
+.experience-project__media {
+  line-height: 0;
+  background: #111;
+
+  video {
+    display: block;
+    width: 100%;
+    max-height: 32rem;
+    aspect-ratio: 16 / 9;
+    object-fit: contain;
+    background: #111;
+  }
+
+  a {
+    color: #fff;
+  }
+}
+
+.experience-stage__empty {
+  margin: 0;
+  padding: 1rem 1.2rem;
+  color: var(--global-text-color-light);
+  font-size: 0.85rem;
+  font-style: italic;
+  border: 1px dashed var(--global-border-color);
+  border-radius: 0.6rem;
+}
+
+@media (max-width: 600px) {
+  .experiences__nav {
+    grid-template-columns: 1fr;
+    margin-bottom: 2.5rem;
+  }
+
+  .experiences__timeline {
+    padding-left: 1.65rem;
+
+    &::before {
+      left: 0.35rem;
+    }
+  }
+
+  .experience-stage__marker {
+    left: -1.65rem;
+    width: 0.8rem;
+    height: 0.8rem;
+  }
+
+  .experience-stage {
+    padding-bottom: 3rem;
+  }
+}

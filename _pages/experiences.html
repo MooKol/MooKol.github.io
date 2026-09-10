@@ -1,0 +1,70 @@
+---
+layout: archive
+permalink: /experiences/
+title: "Experiences"
+excerpt: "Selected robotics and mechanical engineering projects from my PhD, MSc, and BSc studies."
+author_profile: true
+redirect_from:
+  - /year-archive/
+  - /wordpress/blog-posts/
+---
+
+<div class="experiences">
+  <p class="experiences__intro">
+    A selection of projects from my academic journey in robotics and mechanical engineering.
+    Each project includes a short demonstration and its main areas of focus.
+  </p>
+
+  <nav class="experiences__nav" aria-label="Jump to an academic stage">
+    {% for experience in site.data.experiences %}
+      <a href="#{{ experience.id }}">
+        <span>{{ experience.degree }}</span>
+        <small>{{ experience.period }}</small>
+      </a>
+    {% endfor %}
+  </nav>
+
+  <div class="experiences__timeline">
+    {% for experience in site.data.experiences %}
+      <section class="experience-stage" id="{{ experience.id }}" aria-labelledby="{{ experience.id }}-title">
+        <header class="experience-stage__header">
+          <div class="experience-stage__marker" aria-hidden="true"></div>
+          <p class="experience-stage__period">{{ experience.period }}</p>
+          <h2 id="{{ experience.id }}-title">{{ experience.degree }}</h2>
+          <p class="experience-stage__field">{{ experience.field }}</p>
+        </header>
+
+        {% if experience.projects.size > 0 %}
+          <div class="experience-projects">
+            {% for project in experience.projects %}
+              <article class="experience-project">
+                <div class="experience-project__content">
+                  <p class="experience-project__year">{{ project.year }}</p>
+                  <h3>{{ project.title }}</h3>
+
+                  {% if project.keywords.size > 0 %}
+                    <ul class="experience-project__keywords" aria-label="Project keywords">
+                      {% for keyword in project.keywords %}
+                        <li>{{ keyword }}</li>
+                      {% endfor %}
+                    </ul>
+                  {% endif %}
+                </div>
+
+                <div class="experience-project__media">
+                  <video controls preload="metadata" playsinline aria-label="Video demonstration of {{ project.title | escape }}">
+                    <source src="{{ project.video | relative_url }}" type="video/mp4">
+                    Your browser does not support embedded video.
+                    <a href="{{ project.video | relative_url }}">Download the {{ project.title }} video</a>.
+                  </video>
+                </div>
+              </article>
+            {% endfor %}
+          </div>
+        {% else %}
+          <p class="experience-stage__empty">Project videos will be added here.</p>
+        {% endif %}
+      </section>
+    {% endfor %}
+  </div>
+</div>

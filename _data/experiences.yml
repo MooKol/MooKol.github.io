@@ -1,0 +1,47 @@
+# Experience sections are shown in this order on the page.
+#
+# To add a project, copy one complete project block (from "- title" through
+# "video") into the relevant "projects" list. For an empty section, first
+# change "projects: []" to "projects:". Keep text containing a colon in
+# quotation marks. Videos should be stored in the site's /videos folder.
+
+- id: phd
+  degree: "PhD"
+  period: "2023–Present"
+  field: "Robotics"
+  projects:
+    - title: "MoveIt Digital Twin"
+      year: "Add year"
+      keywords:
+        - "MoveIt"
+        - "Digital Twin"
+        - "Robot Simulation"
+      video: "/videos/Moveit_digitaltwin.mp4"
+
+    - title: "Joystick Control"
+      year: "Add year"
+      keywords:
+        - "Joystick Control"
+        - "Teleoperation"
+        - "Robotics"
+      video: "/videos/Joystick_control_v2.mp4"
+
+- id: msc
+  degree: "MSc"
+  period: "2019–2022"
+  field: "Mechanical Engineering – Robotics"
+  projects: []
+
+- id: bsc
+  degree: "BSc"
+  period: "2015–2019"
+  field: "Mechanical Engineering"
+  projects: []
+
+# Example project block:
+#    - title: "Project title"
+#      year: "2021"
+#      keywords:
+#        - "Keyword one"
+#        - "Keyword two"
+#      video: "/videos/video-file.mp4"
