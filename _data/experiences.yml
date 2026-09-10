@@ -53,8 +53,35 @@
 - id: msc
   degree: "MSc"
   period: "2019–2022"
-  field: "Mechanical Engineering – SoftRobotics"
-  projects: []
+  field: "Mechanical Engineering – Soft Robotics"
+  projects:
+    - title: "Adjustable Wave-like Robot (AWR)"
+      year: "2022"
+      keywords:
+        - "Novel Design"
+        - "Adjustable Height"
+        - "Continuum Robot"
+        - "ESP32"
+        - "Patent"
+      video: "/videos/AWRobot.mp4"
+
+    - title: "Adjustable Wave-like Robot (AWR) Simulation"
+      year: "2022"
+      keywords:
+        - "ADAMS Simulation"
+        - "Kinematic Analysis"
+        - "Dynamic Analysis"
+        - "Lagrangian Mechanics"
+      video: "/videos/AWRobot_2.mp4"
+
+    - title: "Earthworm-Inspired In-Pipe Soft Robot (ESR)"
+      year: "2021"
+      keywords:
+        - "Bio-inspired Soft Robot"
+        - "In-pipe Robots"
+        - "Longitudinal Actuator"
+        - "McKibben Actuator"
+      video: "/videos/Earthworm Inspired Soft Robot(ESR).mp4"
 
 - id: bsc
   degree: "BSc"
