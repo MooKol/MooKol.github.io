@@ -52,7 +52,7 @@ redirect_from:
                 </div>
 
                 <div class="experience-project__media">
-                  <video controls preload="metadata" playsinline aria-label="Video demonstration of {{ project.title | escape }}">
+                  <video width="432" controls preload="metadata" playsinline aria-label="Video demonstration of {{ project.title | escape }}">
                     <source src="{{ project.video | relative_url }}" type="video/mp4">
                     Your browser does not support embedded video.
                     <a href="{{ project.video | relative_url }}">Download the {{ project.title }} video</a>.

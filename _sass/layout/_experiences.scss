@@ -122,9 +122,12 @@
 .experience-projects {
   display: grid;
   gap: 1.35rem;
+  width: 100%;
+  max-width: 27rem;
 }
 
 .experience-project {
+  width: 100%;
   overflow: hidden;
   border: 1px solid var(--global-border-color);
   border-radius: 0.75rem;
@@ -178,9 +181,7 @@
   video {
     display: block;
     width: 100%;
-    max-height: 32rem;
-    aspect-ratio: 16 / 9;
-    object-fit: contain;
+    height: auto;
     background: #111;
   }
 
