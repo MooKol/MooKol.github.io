@@ -8,34 +8,58 @@
 - id: phd
   degree: "PhD"
   period: "2023–Present"
-  field: "Robotics"
+  field: "Construction Robotics"
   projects:
-    - title: "MoveIt Digital Twin"
-      year: "Add year"
+    - title: "Tower Crane Digital Twin"
+      year: "2026"
       keywords:
-        - "MoveIt"
+        - "Tower Crane"
         - "Digital Twin"
-        - "Robot Simulation"
+        - "Hardware deployment"
+        - "MoveIt"
+        - "ROS2"
       video: "/videos/Moveit_digitaltwin.mp4"
 
-    - title: "Joystick Control"
-      year: "Add year"
+    - title: "Tower Crane Teleoperation Control"
+      year: "2026"
       keywords:
-        - "Joystick Control"
         - "Teleoperation"
-        - "Robotics"
+        - "Tower Crane"
+        - "Joystick Control"
+        - "ROS2"
       video: "/videos/Joystick_control_v2.mp4"
+
+    - title: "RobotDog (Go1) Autonomous Navigation"
+      year: "2025"
+      keywords:
+        - "Autonomous Navigation"
+        - "RobotDog"
+        - "ROS2"
+        - "Nav2"
+        - "LiDAR"
+      video: "/videos/RobotDog_1.mp4"
+
+    - title: "RobotDog (Go1) Inspection Task"
+      year: "2025"
+      keywords:
+        - "Autonomous Navigation"
+        - "RobotDog"
+        - "ROS2"
+        - "Camera"
+        - "Inspection Task"
+      video: "/videos/RobotDog_2.mp4"
+
 
 - id: msc
   degree: "MSc"
   period: "2019–2022"
-  field: "Mechanical Engineering – Robotics"
+  field: "Mechanical Engineering – SoftRobotics"
   projects: []
 
 - id: bsc
   degree: "BSc"
   period: "2015–2019"
-  field: "Mechanical Engineering"
+  field: "Mechanical Engineering - Manufacturing and Production"
   projects: []
 
 # Example project block:
