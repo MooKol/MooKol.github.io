@@ -51,13 +51,42 @@ redirect_from:
                   {% endif %}
                 </div>
 
-                <div class="experience-project__media">
-                  <video width="432" controls preload="metadata" playsinline aria-label="Video demonstration of {{ project.title | escape }}">
-                    <source src="{{ project.video | relative_url }}" type="video/mp4">
-                    Your browser does not support embedded video.
-                    <a href="{{ project.video | relative_url }}">Download the {{ project.title }} video</a>.
-                  </video>
-                </div>
+                {% if project.image %}
+                  <figure class="experience-project__media experience-project__image">
+                    <img src="{{ project.image | relative_url }}" alt="{{ project.image_alt | default: project.title | escape }}" loading="lazy">
+                  </figure>
+                {% endif %}
+
+                {% if project.video %}
+                  <div class="experience-project__media">
+                    <video width="432" controls preload="metadata" playsinline aria-label="Video demonstration of {{ project.title | escape }}">
+                      <source src="{{ project.video | relative_url }}" type="video/mp4">
+                      Your browser does not support embedded video.
+                      <a href="{{ project.video | relative_url }}">Download the {{ project.title }} video</a>.
+                    </video>
+                  </div>
+                {% endif %}
+
+                {% if project.youtube_id %}
+                  <div class="experience-project__media experience-project__youtube">
+                    <iframe
+                      src="https://www.youtube-nocookie.com/embed/{{ project.youtube_id | escape }}"
+                      title="YouTube video: {{ project.title | escape }}"
+                      loading="lazy"
+                      allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+                      referrerpolicy="strict-origin-when-cross-origin"
+                      allowfullscreen>
+                    </iframe>
+                  </div>
+                {% endif %}
+
+                {% if project.url %}
+                  <div class="experience-project__links">
+                    <a href="{{ project.url | escape }}" target="_blank" rel="noopener noreferrer">
+                      Watch on YouTube <span aria-hidden="true">↗</span>
+                    </a>
+                  </div>
+                {% endif %}
               </article>
             {% endfor %}
           </div>

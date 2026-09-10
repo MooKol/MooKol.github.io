@@ -175,18 +175,59 @@
 }
 
 .experience-project__media {
+  margin: 0;
   line-height: 0;
+  border-top: 1px solid var(--global-border-color);
   background: #111;
 
-  video {
+  video,
+  img,
+  iframe {
     display: block;
     width: 100%;
+    border: 0;
+  }
+
+  video,
+  img {
     height: auto;
+  }
+
+  video {
     background: #111;
   }
 
   a {
     color: #fff;
+  }
+}
+
+.experience-project__image {
+  background: var(--experience-surface);
+}
+
+.experience-project__youtube iframe {
+  aspect-ratio: 16 / 9;
+  background: #111;
+}
+
+.experience-project__links {
+  padding: 0.8rem 1.2rem;
+  border-top: 1px solid var(--global-border-color);
+
+  a {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.3rem;
+    color: var(--experience-accent);
+    font-size: 0.78rem;
+    font-weight: 700;
+    text-decoration: none;
+
+    &:hover,
+    &:focus-visible {
+      text-decoration: underline;
+    }
   }
 }
 

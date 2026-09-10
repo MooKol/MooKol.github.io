@@ -3,7 +3,9 @@
 # To add a project, copy one complete project block (from "- title" through
 # "video") into the relevant "projects" list. For an empty section, first
 # change "projects: []" to "projects:". Keep text containing a colon in
-# quotation marks. Videos should be stored in the site's /videos folder.
+# quotation marks. Videos should be stored in /videos and images in /images.
+# The optional "youtube_id" and "url" fields add an embedded YouTube player
+# and a direct external link.
 
 - id: phd
   degree: "PhD"
@@ -87,7 +89,19 @@
   degree: "BSc"
   period: "2015–2019"
   field: "Mechanical Engineering - Manufacturing and Production"
-  projects: []
+  projects:
+    - title: "RoboCup Small Size League (SSL) Robot"
+      year: "2019"
+      keywords:
+        - "SSL Robot"
+        - "Mechanical Design"
+        - "Machine Learning"
+        - "Vision System"
+      video: "/videos/SSLRobot.mp4"
+      image: "/images/SSLRobot.jpg"
+      image_alt: "Rendering of the RoboCup Small Size League robot"
+      youtube_id: "G4MnGQfKspI"
+      url: "https://www.youtube.com/watch?v=G4MnGQfKspI"
 
 # Example project block:
 #    - title: "Project title"
@@ -96,3 +110,7 @@
 #        - "Keyword one"
 #        - "Keyword two"
 #      video: "/videos/video-file.mp4"
+#      image: "/images/image-file.jpg"          # optional
+#      image_alt: "Description of the image"    # optional
+#      youtube_id: "YouTube video ID"           # optional
+#      url: "https://www.youtube.com/watch?v=ID" # optional
