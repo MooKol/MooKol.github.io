@@ -31,6 +31,15 @@
         - "ROS2"
       video: "/videos/Joystick_control_v2.mp4"
 
+    - title: "Tower Crane Swing Control"
+      year: "2026"
+      keywords:
+        - "Tower Crane"
+        - "Swing Simulation"
+        - "Crane Dynamics"
+        - "Simulation"
+      video: "/videos/Crane_Swings.mp4"
+
     - title: "RobotDog (Go1) Autonomous Navigation"
       year: "2025"
       keywords:
